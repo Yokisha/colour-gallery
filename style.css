@@ -1,0 +1,24 @@
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body { margin: 0; padding: 1.5rem; background: #202020; color: #f2f2f2; font: 1rem/1.5 system-ui, sans-serif; }
+header, #tools, .actions { display: flex; flex-wrap: wrap; align-items: center; gap: .75rem 1.25rem; }
+header { margin-bottom: 1.5rem; }
+h1 { margin: 0; font-size: 1.35rem; font-weight: 600; }
+#status, #caption { margin: 0; color: #bdbdbd; }
+#tools label { display: flex; align-items: center; gap: .5rem; }
+button, .button { padding: .45rem .9rem; border: 1px solid #6b6b6b; border-radius: 3px; background: #2e2e2e; color: inherit; font: inherit; cursor: pointer; }
+button:hover, .button:hover { background: #3b3b3b; }
+:focus-visible, .button:focus-within { outline: 3px solid #f2f2f2; outline-offset: 2px; }
+.button input { position: absolute; width: 1px; height: 1px; opacity: 0; }
+#colour { width: 3rem; height: 2.2rem; padding: 0; border: 0; background: none; }
+#welcome { padding: 18vh 1rem; text-align: center; }
+.row { display: flex; gap: 8px; margin-bottom: 8px; }
+.photo { flex: none; padding: 0; border: 0; border-radius: 0; overflow: hidden; }
+.photo img { display: block; width: 100%; object-fit: cover; }
+.palette { display: flex; height: 8px; }
+dialog { max-width: 94vw; max-height: 96vh; padding: 1rem; border: 0; background: #161616; color: inherit; }
+dialog::backdrop { background: #000c; }
+#large { display: block; max-width: 100%; max-height: 72vh; margin: auto; }
+#large-palette { margin: .5rem 0; }
+#large-palette .palette { height: 24px; }
+.actions { margin-top: .75rem; }

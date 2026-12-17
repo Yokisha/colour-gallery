@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Colour Gallery</title>
+<link rel="stylesheet" href="style.css">
+<script type="module" src="src/app.js"></script>
+</head>
+<body>
+<header>
+<h1>Colour Gallery</h1>
+<label class="button">Add photos <input id="files" type="file" accept="image/*" multiple></label>
+<div id="tools" hidden>
+<label>Find a colour <input id="colour" type="color" value="#2d6fa3"></label>
+<button id="all" type="button">Show all</button>
+</div>
+<p id="status" role="status"></p>
+</header>
+<section id="welcome">
+<p>Add photos, or drop them anywhere on this page. They stay on your computer.</p>
+<button id="samples" type="button">Try generated pictures</button>
+</section>
+<main id="gallery"></main>
+<dialog id="viewer" aria-labelledby="caption">
+<img id="large" alt="">
+<div id="large-palette"></div>
+<p id="caption"></p>
+<div class="actions">
+<button id="previous" type="button">Previous</button>
+<button id="next" type="button">Next</button>
+<button id="similar" type="button">Similar colours</button>
+<button id="close" type="button">Close</button>
+</div>
+</dialog>
+</body>
+</html>
